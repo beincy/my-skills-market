@@ -70,6 +70,32 @@
 
 ---
 
+### cross-cli-collab — 跨命令行智能体协作
+
+> tell 技能的超集：不只解决"怎么发"，还解决"要不要发、发给谁、发什么"。
+
+**安装：**
+```bash
+/plugin install cross-cli-collab@my-skills-market
+```
+
+**使用：**
+交代任务时带上协作意图（如"协作完成"、"分给 codex 分析"、"交给 grok 实现"、"多 agent 并行"），自动按任务类型路由分发：
+
+| 智能体 | 擅长 |
+|---|---|
+| Codex | 分析类、复杂类、深度思考、难题、bug、方案探索 |
+| Grok | 中高级开发、功能实现、架构/方案分析、粗目标自主研发 |
+| Antigravity | 中低级任务、文档、大批量修改、实际执行 |
+| Claude Code | 短小精准、快速完成的杂活 |
+
+**核心规则：**
+- 无协作意图默认自己完成；点名智能体优先于路由表
+- 分发前检查目标 `agent_state`，繁忙不打扰
+- 排除当前会话自身；路由可降级，全部不可用则自己做
+
+---
+
 ## 本地开发测试
 
 ```bash
@@ -83,4 +109,5 @@ claude plugin validate .
 ## 安装插件命令
 ```bash
 npx skills add https://github.com/beincy/my-skills-market --skill ai-native-coder-zh
+npx skills add https://github.com/beincy/my-skills-market --skill cross-cli-collab
 ```

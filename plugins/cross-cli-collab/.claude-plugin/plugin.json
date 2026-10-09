@@ -1,0 +1,8 @@
+{
+  "name": "cross-cli-collab",
+  "description": "跨命令行智能体协作：按任务类型把工作分发给终端里的 Codex / Grok / Antigravity / 其他 Claude 会话，基于 tell 技能的调度规范",
+  "version": "1.0.0",
+  "author": {
+    "name": "bianhui"
+  }
+}
