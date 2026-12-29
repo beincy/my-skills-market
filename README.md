@@ -94,6 +94,20 @@ npx skills add . --skill hc orchestrate -a codex -g
 
 ---
 
+### call-advisor — 顾问咨询
+
+[call-advisor](plugins/call-advisor/skills/call-advisor/SKILL.md) 配合 [hc](plugins/hc/skills/hc/SKILL.md) 异步征求专业建议。主任务默认继续推进，也可由子 Agent 代询。尽量在 5 轮内解决，10 轮后仍未解决则记录到当前目录的 `advisor-back.md` 并告知用户。
+
+在仓库根目录安装，并在 hc 管理的终端内使用。
+
+```bash
+npx skills add . --skill hc call-advisor -a codex -g
+```
+
+示例请求：`$call-advisor 登录超时修复后又复现了，请咨询顾问分析原因，同时继续排查日志。`
+
+---
+
 ## 本地开发测试
 
 ```bash

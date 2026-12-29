@@ -1,0 +1,8 @@
+{
+  "name": "call-advisor",
+  "description": "通过 hc 异步咨询专业顾问，跟进疑难问题并回收顾问终端。",
+  "version": "1.0.0",
+  "author": {
+    "name": "bianhui"
+  }
+}

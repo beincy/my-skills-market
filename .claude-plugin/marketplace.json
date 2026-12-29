@@ -21,6 +21,12 @@
       "source": "./plugins/orchestrate",
       "description": "配合 hc 按任务类型和模型负载调度 Agent，通过回调收集结果并回收终端。",
       "version": "1.0.0"
+    },
+    {
+      "name": "call-advisor",
+      "source": "./plugins/call-advisor",
+      "description": "通过 hc 异步咨询专业顾问，跟进疑难问题并回收顾问终端。",
+      "version": "1.0.0"
     }
   ]
 }
