@@ -1,0 +1,8 @@
+{
+  "name": "hc",
+  "description": "通过 Herdr Core 管理持久终端、协调 Agent、接收子任务通知和订阅事件。",
+  "version": "1.0.0",
+  "author": {
+    "name": "bianhui"
+  }
+}

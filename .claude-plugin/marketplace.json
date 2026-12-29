@@ -9,6 +9,12 @@
       "source": "./plugins/skuuhui",
       "description": "skuuhui 规范驱动开发技能，支持精简问答、需求澄清、任务规划和自主执行验收。",
       "version": "2.1.0"
+    },
+    {
+      "name": "hc",
+      "source": "./plugins/hc",
+      "description": "通过 Herdr Core 管理持久终端、协调 Agent、接收子任务通知和订阅事件。",
+      "version": "1.0.0"
     }
   ]
 }

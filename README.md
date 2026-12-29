@@ -68,6 +68,18 @@ npx skills add . --skill skuuhui
 
 ---
 
+### hc — Herdr Core 终端与 Agent 管理
+
+[hc](plugins/hc/skills/hc/SKILL.md) 使用本机 `hc --skill` 手册，支持管理持久终端、派发任务、接收回报和订阅事件。需要已安装 Herdr Core 且能在命令行运行 `hc`。
+
+在仓库根目录运行以下命令，为 Codex 全局安装。
+
+```bash
+npx skills add . --skill hc -a codex -g
+```
+
+---
+
 ## 本地开发测试
 
 ```bash
