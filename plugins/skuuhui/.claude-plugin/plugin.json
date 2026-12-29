@@ -1,7 +1,7 @@
 {
   "name": "skuuhui",
-  "description": "任务开始前的头脑风暴提示词命令，帮助全面拆解任务、发现风险、提升执行质量",
-  "version": "1.0.1",
+  "description": "skuuhui 规范驱动开发技能，按需进行需求澄清、任务规划和执行验收。",
+  "version": "2.0.0",
   "author": {
     "name": "bianhui"
   }
