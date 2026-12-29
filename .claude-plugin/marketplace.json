@@ -15,6 +15,12 @@
       "source": "./plugins/hc",
       "description": "通过 Herdr Core 管理持久终端、协调 Agent、接收子任务通知和订阅事件。",
       "version": "1.0.0"
+    },
+    {
+      "name": "orchestrate",
+      "source": "./plugins/orchestrate",
+      "description": "配合 hc 按任务类型和模型负载调度 Agent，通过回调收集结果并回收终端。",
+      "version": "1.0.0"
     }
   ]
 }
