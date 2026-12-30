@@ -15,15 +15,13 @@ description: 使用 Herdr Core 的 hc CLI 管理持久终端、协调 Agent、�
 
 ## 派发与回报
 
-仅在用户授权委派时启动 Agent。先用 `hc templates` 确认模板，交互式 Agent 用 `--bg`，把任务范围、交付物和回报方式放进首条消息。默认子终端随父进程结束。
+仅在用户授权委派时启动 Agent。建议使用交互式会话，将启动与发送任务分开。用 `hc run --bg` 启动时不附带提示词，等 Agent 就绪后再用 `hc send` 发送首条任务。后续追问或追加任务也可以用 `hc send` 发到同一终端。默认子终端随父进程结束。
 
-例如，已确认 reviewer 模板和父终端地址后，在项目根目录运行：
+以 Codex 为例，先用 `hc templates` 确认没有同名模板自动注入指令。假设启动后返回的终端 ID 为 `t7`。
 
-```sh
-hc run --bg --name review --cwd "$PWD" reviewer "只读审查当前改动，不再委派。完成或受阻时用 hc send $HC_TERMINAL_ID 回报结论和证据。"
-```
-
-检查 `first_message.sent`。若为 false 或发送结果不明，先查看屏幕和状态，避免重复派发。遇到需要用户决定的授权提示，转述给用户。
+1. 执行 `hc run --bg codex` 启动交互式会话。
+2. 用 `hc wait t7` 等待，再用 `hc get t7` 核对状态，必要时用 `hc read --lines 0 t7` 确认界面已可输入。遇到需要用户决定的授权提示，转述给用户。
+3. 确认 Agent 已就绪且父终端地址有效后，执行 `hc send t7 "只读审查当前改动，不再委派。完成或受阻时用 hc send $HC_TERMINAL_ID 回报结论和证据。"`。送达不明时先查看屏幕和状态，避免重复派发。
 
 ## 等待与通知
 
