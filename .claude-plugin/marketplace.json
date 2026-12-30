@@ -19,8 +19,8 @@
     {
       "name": "orchestrate",
       "source": "./plugins/orchestrate",
-      "description": "配合 hc 按任务类型和模型负载调度 Agent，通过对话确认需求、核验回报并回收终端。",
-      "version": "1.1.0"
+      "description": "按任务类型和模型负载调度 hc Agent 终端，协调用户与执行方确认需求，达成一致后派发任务并核验回报。",
+      "version": "1.2.0"
     },
     {
       "name": "call-advisor",
