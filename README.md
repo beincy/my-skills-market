@@ -82,7 +82,7 @@ npx skills add . --skill hc -a codex -g
 
 ### orchestrate — Agent 调度
 
-[orchestrate](plugins/orchestrate/skills/orchestrate/SKILL.md) 配合 [hc](plugins/hc/skills/hc/SKILL.md) 在同一 Herdr Core 会话中按负载派发任务，通过回调收集结果并回收终端。默认每个模型最多并发 2 个任务，总并发超过 5 个需用户确认。
+[orchestrate](plugins/orchestrate/skills/orchestrate/SKILL.md) 配合 [hc](plugins/hc/skills/hc/SKILL.md) 在同一 Herdr Core 会话中按负载派发任务，通过对话确认需求、核验回报并回收终端。主 Agent 在子 Agent 执行时尽量不打断，有疑点时请对方自查并说明依据，不直接查看代码或改动。默认每个模型最多并发 2 个任务，总并发超过 5 个需用户确认。
 
 在仓库根目录安装两个技能，并在 hc 管理的终端内使用。
 
